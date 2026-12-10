@@ -351,6 +351,7 @@ In order to maintain the structure of this repository, please don't directly mak
 * [Activision Tech Reports](https://research.activision.com/tech-reports)
 * [Activision Publications](https://research.activision.com/publications)
 * [Capcom R&D (docswell)](https://www.docswell.com/user/CAPCOM_RandD)
+- [GTA Cheats 6](https://gtacheats6.com/) - Reference database of Grand Theft Auto cheat codes, vehicle mechanics, and platform guides.
 
 
 ---
